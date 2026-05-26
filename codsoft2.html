@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>werlton - Travel Agency</title>
+  <link rel="stylesheet" href="style2.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">werlton</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <section id="hero">
+    <div class="hero-content">
+      <h1>Explore the World with werlton</h1>
+      <p>Your trusted travel agency with guided tours to breathtaking destinations.</p>
+      <a href="#pricing" class="btn">Start Your Journey</a>
+    </div>
+  </section>
+
+  
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>At werlton, we believe travel is more than just visiting places — it’s about creating unforgettable experiences. Our agents guide you through every step, ensuring your journey is seamless and inspiring.</p>
+  </section>
+
+  
+  <section id="features" class="section">
+    <h2>Why Choose Us</h2>
+    <div class="features-grid">
+      <div class="feature">
+        <h3>Expert Guides</h3>
+        <p>Knowledgeable guides who make every trip enriching.</p>
+      </div>
+      <div class="feature">
+        <h3>Custom Packages</h3>
+        <p>Tailored travel experiences to suit your style and budget.</p>
+      </div>
+      <div class="feature">
+        <h3>24/7 Support</h3>
+        <p>We’re here for you anytime, anywhere in the world.</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="pricing" class="section">
+    <h2>Pricing Plans</h2>
+    <div class="pricing-table">
+      <div class="pricing-card basic">
+        <h3>Basic</h3>
+        <p class="price">$499</p>
+        <ul>
+          <li>3-Day Tour</li>
+          <li>Standard Accommodation</li>
+          <li>Group Guide</li>
+        </ul>
+        <a href="#contact" class="btn">Book Now</a>
+      </div>
+      <div class="pricing-card premium">
+        <h3>Premium</h3>
+        <p class="price">$999</p>
+        <ul>
+          <li>7-Day Tour</li>
+          <li>Luxury Accommodation</li>
+          <li>Private Guide</li>
+        </ul>
+        <a href="#contact" class="btn">Book Now</a>
+      </div>
+      <div class="pricing-card elite">
+        <h3>Elite</h3>
+        <p class="price">$1499</p>
+        <ul>
+          <li>10-Day Tour</li>
+          <li>5-Star Accommodation</li>
+          <li>Exclusive Experiences</li>
+        </ul>
+        <a href="#contact" class="btn">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="gallery" class="section">
+    <h2>Travel Gallery</h2>
+    <div class="gallery-grid">
+      <img src="bali 1.png" alt="Gallery Image">
+      <img src="eiffel final1.jpg" alt="Gallery Image">
+      <img src="dubai.jpg" alt="Gallery Image">
+      <img src="ooty.jpg" alt="Gallery Image">
+    </div>
+  </section>
+
+
+  <section id="testimonials" class="section">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonials">
+      <blockquote>"werlton made my trip unforgettable. The guides were amazing!"</blockquote>
+      <blockquote>"Luxury and comfort at its best. Highly recommended!"</blockquote>
+      <blockquote>"The best travel agency I’ve ever booked with. Seamless experience."</blockquote>
+    </div>
+  </section>
+
+  
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  
+  <footer>
+    <p>&copy; 2026 werlton Travel Agency | Follow us on 
+      <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+    </p>
+  </footer>
+
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
